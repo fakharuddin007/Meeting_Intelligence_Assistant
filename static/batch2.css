@@ -1,0 +1,20 @@
+.toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; }
+.toolbar input { flex: 1; min-width: 200px; font: inherit; font-size: .9rem; padding: 8px 14px;
+  border-radius: 14px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; }
+.chip-button { font-size: .85rem; padding: 6px 12px; background: var(--panel);
+  color: var(--ink); border-color: var(--line); }
+.chip-button.on { background: var(--navy); color: var(--cream); }
+.card.p-high { border-left-color: #dc2626; }
+.card.p-medium { border-left-color: #f59e0b; }
+.card.p-low { border-left-color: #2fbf95; }
+.avatar { display: inline-block; margin-right: 6px; padding: 1px 6px; border-radius: 20px;
+  background: var(--cream); color: var(--navy); font-weight: 600; }
+.shimmer { height: 80px; margin: 12px 0; border-radius: 16px;
+  background: linear-gradient(90deg, var(--panel) 25%, var(--line) 50%, var(--panel) 75%);
+  background-size: 200% 100%; animation: shimmer 1.3s linear infinite; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+#toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px);
+  padding: 10px 18px; border-radius: 14px; background: var(--navy); color: var(--cream);
+  opacity: 0; pointer-events: none; transition: .3s; z-index: 5; }
+#toast.show { opacity: 1; transform: translate(-50%, 0); }

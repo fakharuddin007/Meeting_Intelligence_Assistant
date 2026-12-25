@@ -112,3 +112,20 @@ aside button:hover:not(:disabled) { transform: none; box-shadow: none; }
   aside { display: block; transform: translateX(-100%); visibility: hidden; }
   aside.open { transform: none; visibility: visible; }
 }
+
+/* Tidier results */
+@media (min-width: 701px) {
+  aside { position: sticky; top: 0; height: 100vh; align-self: flex-start; overflow-y: auto; }
+  header { position: sticky; top: 10px; z-index: 4; }
+}
+article:has(#results > *) textarea { min-height: 0; height: 120px; box-shadow: none; }
+#results { scroll-margin-top: 100px; }
+#results > p:first-child { background: var(--panel); border: 1px solid var(--line);
+  border-radius: 16px; padding: 16px; line-height: 1.6; }
+.tabs { order: -1; }
+#results h3 { font-size: 1.05rem; margin: 26px 0 10px; }
+#results [data-key]:not(:has(.card)) { opacity: .5; }
+#results [data-key]:not(:has(.card)) h3 { margin: 14px 0 0; }
+#results [data-key]:not(:has(.card)) p { display: none; }
+.card { font-size: .95rem; padding: 12px 16px; }
+blockquote { font-size: .88rem; }
