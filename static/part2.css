@@ -1,0 +1,17 @@
+#how { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-bottom: 20px; }
+article:has(#results > *) #how { display: none; }
+.how-card, .tile { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 14px; }
+.how-card p { margin: 6px 0 0; font-size: .85rem; opacity: .75; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin: 14px 0; }
+.tile strong { display: block; font-size: 1.7rem; color: var(--head); }
+.retry { margin-left: 10px; }
+aside .recent { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.split-button { display: none; }
+@media (min-width: 1100px) {
+  .split-button { display: inline-block; }
+  article:has(#results.split) { max-width: 1200px; }
+  #results.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); column-gap: 20px; }
+  #results.split > * { grid-column: 2; }
+  #results.split > .transcript { grid-column: 1; grid-row: 1 / span 40; align-self: start;
+    position: sticky; top: 100px; max-height: 70vh; }
+}
