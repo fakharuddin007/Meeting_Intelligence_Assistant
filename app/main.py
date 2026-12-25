@@ -53,3 +53,15 @@ async def no_cache(request, call_next):
     response = await call_next(request)
     response.headers["Cache-Control"] = "no-store"
     return response
+
+from app.evidence import check_snippets
+
+
+class EvidenceRequest(BaseModel):
+    text: str = Field(max_length=20000)
+    snippets: list[str] = Field(max_length=200)
+
+
+@app.post("/api/evidence")
+def evidence(request: EvidenceRequest) -> list[bool]:
+    return check_snippets(request.text, request.snippets)
