@@ -5,7 +5,7 @@ from app.llm import call_model
 from app.parser import parse_analysis
 from app.schemas import MeetingAnalysis
 
-PROMPT_PATH = Path("prompts") / "prompt_v1.md"
+PROMPT_PATH = Path("prompts") / "prompt_v2.md"
 
 
 def analyze(meeting_text: str) -> MeetingAnalysis:
@@ -21,3 +21,4 @@ def analyze(meeting_text: str) -> MeetingAnalysis:
 if __name__ == "__main__":
     text = Path(sys.argv[1]).read_text(encoding="utf-8")
     print(analyze(text).model_dump_json(indent=2))
+
