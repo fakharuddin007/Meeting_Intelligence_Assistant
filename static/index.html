@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>minutes - Meeting Intelligence</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Libre+Baskerville:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <section id="welcome">
+    <div class="logo">minutes</div>
+    <h1>Every meeting,<br>clearly decided</h1>
+    <p>Turn messy conversations into decisions, owners and next steps.</p>
+    <div><button id="start" class="main">Start analyzing</button> <button id="try" class="ghost">Try a sample</button></div>
+  </section>
+  <main id="workspace" hidden>
+    <aside id="sidebar">
+      <div class="logo">minutes</div>
+      <button id="new">+ New analysis</button>
+      <small>Samples</small>
+      <div id="samples"></div>
+    </aside>
+    <div class="content">
+      <header><button id="menu">&#9776;</button><span class="chip" id="model">model</span></header>
+      <div class="banner"><h1 id="title">New analysis</h1></div>
+      <article>
+        <textarea id="input" maxlength="20000" placeholder="Paste or drop your meeting notes here..."></textarea>
+        <small id="counter"></small>
+        <button id="analyze" class="main" disabled>Analyze meeting</button>
+        <button id="upload">Upload .txt</button>
+        <input id="file" type="file" accept=".txt" hidden>
+        <p id="loading" hidden>Reading your meeting...</p>
+        <p id="error" role="alert" hidden></p>
+        <div id="results"></div>
+      </article>
+    </div>
+  </main>
+  <button id="theme"></button>
+  <script src="/static/app.js"></script>
+</body>
+</html>
