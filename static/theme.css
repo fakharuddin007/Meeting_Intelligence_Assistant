@@ -92,3 +92,33 @@ article:has(#results > *) .composer #counter { display: none; }
 article:has(#results > *) #how { display: none; }
 article:has(#results > *) { padding-bottom: 12px; }
 header { background: var(--bg); }
+
+/* Warm sand theme */
+:root { --navy: #242424; --cream: #e1a46b; --teal: #cc8d51; }
+:root:not([data-theme="dark"]) { --bg: #e9e1d7; --panel: #f2eee5; --ink: #242424; --head: #242424;
+  --line: #ddd3c6; --shell: transparent;
+  --page: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 900' preserveAspectRatio='xMidYMid slice'><filter id='b' x='-20%' y='-20%' width='140%' height='140%'><feGaussianBlur stdDeviation='12'/></filter><rect width='1440' height='900' fill='%23cfc0b2'/><g filter='url(%23b)'><path d='M-50 180C260 60 480 330 790 220S1230 80 1500 200V380C1180 300 1010 470 700 420S240 260-50 390Z' fill='%23e6dbcf'/><path d='M-50 430C230 320 470 560 780 470S1240 330 1500 450V640C1200 540 960 720 660 650S230 520-50 640Z' fill='%23bba796'/><path d='M-50 690C280 570 520 800 860 720S1260 590 1500 680V950H-50Z' fill='%23ded1c3'/><path d='M-50 810C300 730 600 900 930 830S1300 760 1500 810V950H-50Z' fill='%23ab9585'/></g></svg>"); }
+[data-theme="dark"] { --bg: #1a1918; --panel: #2a2928; --ink: #f2eee5; --head: #e1a46b;
+  --line: #3d3a37; --shell: transparent;
+  --page: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 900' preserveAspectRatio='xMidYMid slice'><filter id='b' x='-20%' y='-20%' width='140%' height='140%'><feGaussianBlur stdDeviation='12'/></filter><rect width='1440' height='900' fill='%231a1918'/><g filter='url(%23b)'><path d='M-50 180C260 60 480 330 790 220S1230 80 1500 200V380C1180 300 1010 470 700 420S240 260-50 390Z' fill='%23262422'/><path d='M-50 430C230 320 470 560 780 470S1240 330 1500 450V640C1200 540 960 720 660 650S230 520-50 640Z' fill='%23332e2a'/><path d='M-50 690C280 570 520 800 860 720S1260 590 1500 680V950H-50Z' fill='%23211f1e'/><path d='M-50 810C300 730 600 900 930 830S1300 760 1500 810V950H-50Z' fill='%233b332d'/></g></svg>"); }
+body, h1, h3, button, input, textarea { font-family: Helvetica, Arial, sans-serif; }
+
+aside { background: none; }
+.brand, .panel { background: var(--panel); border-radius: 14px; padding: 12px 8px; }
+.brand .logo, aside button, aside small { color: var(--ink); }
+aside button:hover, aside button.active { background: #cc8d5130; color: var(--ink); }
+.brand #new, .composer #analyze, #theme { background: linear-gradient(90deg, #cc8d51, #e1a46b); color: #242424; }
+header { background: var(--panel); margin: 12px 12px 0; top: 10px; border-radius: 14px; }
+header h1 { font-size: 1.3rem; }
+.chip { color: var(--ink); opacity: .7; }
+.composer, .composer textarea { color: var(--ink); }
+.composer { background: var(--panel); box-shadow: 0 12px 30px #0002; }
+.composer #upload { background: #cc8d5130; color: var(--ink); }
+#how .how-card, #how .how-card:nth-child(n) { border-top-color: #cc8d51; }
+#results [data-key] .card { background-color: #2f2f2f; color: #fff; }
+#results [data-key="decisions"] .card { border-top-color: #cc8d51; }
+#results [data-key="risks"] .card { border-top-color: #d9776c; }
+.fill { background: #cc8d51; }
+#welcome { background: linear-gradient(90deg, #2b2320ee 25%, #2b232055), url("hero.jpg") center / cover; }
+#welcome h1 { color: #f2eee5; }
+@media (max-width: 700px) { aside { background: var(--bg); } }
