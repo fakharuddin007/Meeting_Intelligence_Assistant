@@ -6,5 +6,6 @@
 - Input is limited to 20,000 characters and was tested in English only.
 - There are no user accounts. Do not expose the app publicly without access
   control, because anyone using it spends your API quota.
-- Meeting text is sent to the model provider. Drafts and recent analyses are
+- Meeting text is sent to the model provider. Recent analyses are
   stored in the browser.
+

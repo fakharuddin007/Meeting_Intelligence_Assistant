@@ -19,7 +19,7 @@ function update() {
   const text = $("input").value;
   $("counter").textContent = `${text.length} / 20000`;
   $("analyze").disabled = busy || !text.trim();
-  save("draft", text);
+  save("draft", "");
 }
 function reset(text = "") {
   $("input").value = text;
@@ -135,7 +135,7 @@ function setTheme(theme) {
 }
 $("theme").onclick = () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
 setTheme(load("theme") || "light");
-reset(load("draft"));
+reset();
 getJson("/health").then((data) => ($("model").textContent = data.model));
 
 {
@@ -148,3 +148,4 @@ getJson("/health").then((data) => ($("model").textContent = data.model));
     else setTheme(next);
   };
 }
+
