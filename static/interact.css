@@ -1,0 +1,14 @@
+.card, .how-card, .tile { background-image: radial-gradient(220px circle at var(--x, -300px) var(--y, -300px), #2fbf9526, transparent 70%); }
+.tile, .how-card { transition: transform .25s; }
+.tile { cursor: pointer; }
+.tile:hover, .how-card:hover { transform: translateY(-4px); }
+.progress { margin-bottom: 12px; }
+.track { height: 8px; border-radius: 8px; background: var(--line); overflow: hidden; }
+.fill { height: 100%; width: 0; background: #2fbf95; transition: width .4s ease; }
+.card.done strong { text-decoration: line-through; }
+.card.done { opacity: .6; }
+button { position: relative; overflow: hidden; }
+.ripple { position: absolute; width: 12px; height: 12px; margin: -6px; border-radius: 50%;
+  background: currentColor; opacity: .3; pointer-events: none; animation: ripple .6s ease-out forwards; }
+@keyframes ripple { to { transform: scale(18); opacity: 0; } }
+textarea.dragging { border: 2px dashed #2fbf95; }
