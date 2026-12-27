@@ -128,4 +128,5 @@ render = (data) => {
 };
 
 const tidyRender = render;
-render = (data) => { tidyRender(data); $("results").scrollIntoView(); };
+render = (data) => { tidyRender(data); };
+
