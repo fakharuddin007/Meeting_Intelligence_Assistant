@@ -122,3 +122,8 @@ header h1 { font-size: 1.3rem; }
 #welcome { background: linear-gradient(90deg, #2b2320ee 25%, #2b232055), url("hero.jpg") center / cover; }
 #welcome h1 { color: #f2eee5; }
 @media (max-width: 700px) { aside { background: var(--bg); } }
+
+/* Wider sidebar, full recent titles */
+aside { width: 290px; scrollbar-width: thin; }
+aside .recent { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.4; }
+@media (min-width: 701px) { .collapsed aside { margin-left: -290px; } }

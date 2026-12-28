@@ -54,7 +54,7 @@
     if (!list.length) return;
     add(box, "small", "Recent");
     list.forEach((entry) => {
-      const button = add(box, "button", entry.title, "recent");
+      const button = add(box, "button", entry.data.meeting_title || entry.data.summary.split(". ")[0], "recent");
       button.title = entry.title;
       button.onclick = () => {
         reset(entry.text);
@@ -108,3 +108,4 @@
   };
   showRecent();
 }
+
